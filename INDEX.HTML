@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercícios de Vetores</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:10px;
+    box-shadow:0 2px 6px rgba(0,0,0,.1);
+}
+
+button{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0b5ed7;
+}
+
+.resultado{
+    margin-top:10px;
+    padding:10px;
+    background:#eef5ff;
+    border-radius:5px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Lista de Exercícios de Vetores</h1>
+
+<div class="container">
+
+<div class="card"><h3>Atividade 1</h3><button onclick="atividade1()">Executar</button><div id="res1" class="resultado"></div></div>
+<div class="card"><h3>Atividade 2</h3><button onclick="atividade2()">Executar</button><div id="res2" class="resultado"></div></div>
+<div class="card"><h3>Atividade 3</h3><button onclick="atividade3()">Executar</button><div id="res3" class="resultado"></div></div>
+<div class="card"><h3>Atividade 4</h3><button onclick="atividade4()">Executar</button><div id="res4" class="resultado"></div></div>
+<div class="card"><h3>Atividade 5</h3><button onclick="atividade5()">Executar</button><div id="res5" class="resultado"></div></div>
+
+<div class="card"><h3>Atividade 6</h3><button onclick="atividade6()">Executar</button><div id="res6" class="resultado"></div></div>
+<div class="card"><h3>Atividade 7</h3><button onclick="atividade7()">Executar</button><div id="res7" class="resultado"></div></div>
+<div class="card"><h3>Atividade 8</h3><button onclick="atividade8()">Executar</button><div id="res8" class="resultado"></div></div>
+<div class="card"><h3>Atividade 9</h3><button onclick="atividade9()">Executar</button><div id="res9" class="resultado"></div></div>
+<div class="card"><h3>Atividade 10</h3><button onclick="atividade10()">Executar</button><div id="res10" class="resultado"></div></div>
+
+<div class="card"><h3>Atividade 11</h3><button onclick="atividade11()">Executar</button><div id="res11" class="resultado"></div></div>
+<div class="card"><h3>Atividade 12</h3><button onclick="atividade12()">Executar</button><div id="res12" class="resultado"></div></div>
+<div class="card"><h3>Atividade 13</h3><button onclick="atividade13()">Executar</button><div id="res13" class="resultado"></div></div>
+<div class="card"><h3>Atividade 14</h3><button onclick="atividade14()">Executar</button><div id="res14" class="resultado"></div></div>
+<div class="card"><h3>Atividade 15</h3><button onclick="atividade15()">Executar</button><div id="res15" class="resultado"></div></div>
+
+<div class="card"><h3>Atividade 16</h3><button onclick="atividade16()">Executar</button><div id="res16" class="resultado"></div></div>
+<div class="card"><h3>Atividade 17</h3><button onclick="atividade17()">Executar</button><div id="res17" class="resultado"></div></div>
+<div class="card"><h3>Atividade 18</h3><button onclick="atividade18()">Executar</button><div id="res18" class="resultado"></div></div>
+<div class="card"><h3>Atividade 19</h3><button onclick="atividade19()">Executar</button><div id="res19" class="resultado"></div></div>
+<div class="card"><h3>Atividade 20</h3><button onclick="atividade20()">Executar</button><div id="res20" class="resultado"></div></div>
+
+<div class="card"><h3>Atividade 21</h3><button onclick="atividade21()">Executar</button><div id="res21" class="resultado"></div></div>
+<div class="card"><h3>Atividade 22</h3><button onclick="atividade22()">Executar</button><div id="res22" class="resultado"></div></div>
+<div class="card"><h3>Atividade 23</h3><button onclick="atividade23()">Executar</button><div id="res23" class="resultado"></div></div>
+<div class="card"><h3>Atividade 24</h3><button onclick="atividade24()">Executar</button><div id="res24" class="resultado"></div></div>
+<div class="card"><h3>Atividade 25</h3><button onclick="atividade25()">Executar</button><div id="res25" class="resultado"></div></div>
+
+<div class="card"><h3>Atividade 26</h3><button onclick="atividade26()">Executar</button><div id="res26" class="resultado"></div></div>
+<div class="card"><h3>Atividade 27</h3><button onclick="atividade27()">Executar</button><div id="res27" class="resultado"></div></div>
+<div class="card"><h3>Atividade 28</h3><button onclick="atividade28()">Executar</button><div id="res28" class="resultado"></div></div>
+<div class="card"><h3>Atividade 29</h3><button onclick="atividade29()">Executar</button><div id="res29" class="resultado"></div></div>
+<div class="card"><h3>Atividade 30</h3><button onclick="atividade30()">Executar</button><div id="res30" class="resultado"></div></div>
+
+<div class="card"><h3>Atividade 31</h3><button onclick="atividade31()">Executar</button><div id="res31" class="resultado"></div></div>
+<div class="card"><h3>Atividade 32</h3><button onclick="atividade32()">Executar</button><div id="res32" class="resultado"></div></div>
+<div class="card"><h3>Atividade 33</h3><button onclick="atividade33()">Executar</button><div id="res33" class="resultado"></div></div>
+<div class="card"><h3>Atividade 34</h3><button onclick="atividade34()">Executar</button><div id="res34" class="resultado"></div></div>
+<div class="card"><h3>Atividade 35</h3><button onclick="atividade35()">Executar</button><div id="res35" class="resultado"></div></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
